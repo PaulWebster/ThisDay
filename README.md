@@ -14,7 +14,7 @@
     * note it might appear as text in the biography
   * Direct playback links via installed Spotify and YouTube plugins when available.
 * **Smart Caching & Pacing:** Uses LMS's built-in disk cache with automatic daily refresh and request pacing to keep browsing fast and lightweight.
-* **Code written with substantial help from Google Gemini AI but with no automatic commits
+* **AI Helped:** Code written with substantial help from Google Gemini AI but with no automatic commits
 
 ## Requirements
 
@@ -23,11 +23,11 @@
 
 ## Installation
 
-1. Add the repository URL to **LMS Settings > Manage Plugins > Additional Repositories** (or extract the `ThisDay` folder into your LMS `Plugins` directory).
+1. Available via Manage Plugins interface in Lyrion Music Server as a 3rd party plugin
 2. Enable **This Day** and restart Lyrion Music Server.
 3. *(Optional)* In **Material Skin**, open the Home screen menu (**Configure Home Screen**) to enable the **Albums Released On This Day**, **People on This Day** and **Recent Deaths** Home Extra rows.
 
 ## Credits
 
 * Music history data sourced from [musicthisday.com](https://musicthisday.com)
-* Deaths and biographies sourced from [wikipedia.com](https://en.wikipedia.org/wiki/Lists_of_deaths_in_popular_music)
+* Deaths and biographies sourced from [wikipedia.com](https://en.wikipedia.org/wiki/Lists_of_deaths_in_popular_music) via my Radio Now Playing service
