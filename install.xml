@@ -1,0 +1,15 @@
+<?xml version="1.0"?>
+<extension>
+    <name>PLUGIN_THISDAY</name>
+    <module>Plugins::ThisDay::Plugin</module>
+    <version>0.0.1</version>
+    <description>PLUGIN_THISDAY_DESC</description>
+	<icon>html/images/years.png</icon>
+    <creator>Paul Webster</creator>
+    <defaultState>enabled</defaultState>
+    <targetApplication>
+        <id>SlimServer</id>
+        <minVersion>9.0</minVersion>
+        <maxVersion>*</maxVersion>
+    </targetApplication>
+</extension>

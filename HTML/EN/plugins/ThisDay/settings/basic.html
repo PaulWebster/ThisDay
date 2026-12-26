@@ -1,0 +1,24 @@
+[% PROCESS settings/header.html %]
+
+	[% WRAPPER setting title="PLUGIN_THISDAY_LIBRARY_ONLY" desc="PLUGIN_THISDAY_LIBRARY_ONLY_DESC" %]
+		<input type="checkbox" name="pref_libraryOnly" id="pref_libraryOnly" value="1" [% IF prefs.pref_libraryOnly %]checked="checked"[% END %] />
+	[% END %]
+
+	[% WRAPPER setting title="PLUGIN_THISDAY_HIDE_CAUSE" desc="PLUGIN_THISDAY_HIDE_CAUSE_DESC" %]
+        <input type="checkbox" name="pref_hideCauseOfDeath" id="pref_hideCauseOfDeath" value="1" [% IF prefs.pref_hideCauseOfDeath %]checked="checked"[% END %] />
+    [% END %]
+
+    [% WRAPPER setting title="PLUGIN_THISDAY_RECENT_DAYS" desc="PLUGIN_THISDAY_RECENT_DAYS_DESC" %]
+        <input type="text" class="stdedit sliderInput_1_60" name="pref_recentDeathDays" id="pref_recentDeathDays" value="[% prefs.pref_recentDeathDays %]" size="4" />
+    [% END %]
+	
+    [% WRAPPER setting title="PLUGIN_THISDAY_HIDE_EMPTY_EXTRAS" desc="PLUGIN_THISDAY_HIDE_EMPTY_EXTRAS_DESC" %]
+        <input type="checkbox" name="pref_hideEmptyHomeExtras" id="pref_hideEmptyHomeExtras" value="1" [% IF prefs.pref_hideEmptyHomeExtras %]checked="checked"[% END %] />
+    [% END %]
+
+	[% WRAPPER setting title="PLUGIN_THISDAY_CLEAR_CACHE" desc="PLUGIN_THISDAY_CLEAR_CACHE_DESC" %]
+		<input type="submit" name="clearCache" value="[% 'PLUGIN_THISDAY_CLEAR_CACHE' | string %]" class="stdclick" />
+	[% END %]
+
+[% PROCESS settings/footer.html %]
+

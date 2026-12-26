@@ -1,0 +1,464 @@
+PLUGIN_THISDAY
+	DE	This Day
+	EN	This Day
+	FR	This Day
+
+PLUGIN_THISDAY_DESC
+	DE	Zeigt bemerkenswerte musikalische Ereignisse für das heutige Datum im Menü und auf dem Material-Skin-Startbildschirm an.
+	EN	Displays notable events for today's date in the menu and Material Skin Home screen.
+	FR	Affiche les événements marquants de la date du jour dans le menu et sur l'écran d'accueil Material Skin.
+
+PLUGIN_THISDAY_HOME_TITLE
+	DE	Alben an diesem Tag
+	EN	Albums On This Day
+	FR	Albums sortis ce jour-là
+
+PLUGIN_THISDAY_HOME_SUB
+	DE	Bemerkenswerte Alben, die an diesem Tag veröffentlicht wurden
+	EN	Notable albums on this day in history
+	FR	Albums marquants sortis ce jour-là dans l'histoire
+
+PLUGIN_THISDAY_ALBUMS_TITLE
+	DE	Alben an diesem Tag
+	EN	Albums On This Day
+	FR	Albums sortis ce jour-là
+
+PLUGIN_THISDAY_ALBUMS_SUB
+	DE	Bemerkenswerte Alben, die an diesem Tag veröffentlicht wurden
+	EN	Notable albums on this day in history
+	FR	Albums marquants sortis ce jour-là dans l'histoire
+
+PLUGIN_THISDAY_NO_ALBUMS
+	DE	Keine bemerkenswerten Alben für das heutige Datum gefunden.
+	EN	No notable albums found for today's date.
+	FR	Aucun album marquant trouvé pour la date du jour.
+
+PLUGIN_THISDAY_PEOPLE_TITLE
+	DE	Persönlichkeiten an diesem Tag
+	EN	People On This Day
+	FR	Personnalités ce jour-là
+
+PLUGIN_THISDAY_PEOPLE_SUB
+	DE	Musiker, die an diesem Tag geboren wurden oder gestorben sind
+	EN	Musicians born or died on this day in history
+	FR	Musiciens nés ou décédés ce jour-là dans l'histoire
+
+PLUGIN_THISDAY_NO_PEOPLE
+	DE	Keine bemerkenswerten Persönlichkeiten für das heutige Datum gefunden.
+	EN	No notable people found for today's date.
+	FR	Aucune personnalité marquante trouvée pour la date du jour.
+
+PLUGIN_THISDAY_LOADING_ERROR
+	DE	Daten konnten nicht abgerufen werden.
+	EN	Unable to fetch album data.
+	FR	Impossible de récupérer les données.
+	
+PLUGIN_THISDAY_SETTINGS
+	DE	This Day-Einstellungen
+	EN	This Day Settings
+	FR	Paramètres de This Day
+
+PLUGIN_THISDAY_LIBRARY_ONLY
+	DE	Nur Künstler aus der lokalen Bibliothek anzeigen
+	EN	Only Show Artists in Local Library
+	FR	Afficher uniquement les artistes de la bibliothèque locale
+
+PLUGIN_THISDAY_LIBRARY_ONLY_DESC
+	DE	Wenn aktiviert, werden nur Alben und Persönlichkeiten angezeigt, deren Künstler, Künstlername (AKA) oder Band in Ihrer lokalen LMS-Musikbibliothek vorhanden ist.
+	EN	When enabled, only albums and people whose artist, stage name (AKA), or band exists in your local LMS music library will be displayed.
+	FR	Lorsque cette option est activée, seuls les albums et les personnalités dont l'artiste, le nom de scène ou le groupe figure dans votre bibliothèque musicale LMS locale sont affichés.
+
+PLUGIN_THISDAY_CLEAR_CACHE
+	DE	Cache leeren
+	EN	Clear Cache
+	FR	Vider le cache
+
+PLUGIN_THISDAY_CLEAR_CACHE_DESC
+	DE	Zwischengespeicherte Daten löschen, damit bei der nächsten Anfrage aktuelle Einträge vom Server abgerufen werden.
+	EN	Clear cached data so the next request fetches fresh entries from the server.
+	FR	Vider les données en cache afin que la prochaine requête récupère de nouvelles entrées depuis le serveur.
+
+PLUGIN_THISDAY_CACHE_CLEARED
+	DE	Cache geleert.
+	EN	Cache cleared.
+	FR	Cache vidé.
+
+PLUGIN_THISDAY_SELECT_DATE
+	DE	Datum auswählen
+	EN	Select Date
+	FR	Choisir une date
+
+PLUGIN_THISDAY_SELECT_DATE_SUB
+	DE	Alben und Persönlichkeiten für einen bestimmten Monat und Tag durchsuchen
+	EN	Browse albums and people for a specific month and day
+	FR	Parcourir les albums et personnalités pour un mois et un jour précis
+
+PLUGIN_THISDAY_SELECT_DAY
+	DE	Tag auswählen
+	EN	Select Day
+	FR	Choisir un jour
+
+PLUGIN_THISDAY_MONTH_01
+	DE	Januar
+	EN	January
+	FR	Janvier
+
+PLUGIN_THISDAY_MONTH_02
+	DE	Februar
+	EN	February
+	FR	Février
+
+PLUGIN_THISDAY_MONTH_03
+	DE	März
+	EN	March
+	FR	Mars
+
+PLUGIN_THISDAY_MONTH_04
+	DE	April
+	EN	April
+	FR	Avril
+
+PLUGIN_THISDAY_MONTH_05
+	DE	Mai
+	EN	May
+	FR	Mai
+
+PLUGIN_THISDAY_MONTH_06
+	DE	Juni
+	EN	June
+	FR	Juin
+
+PLUGIN_THISDAY_MONTH_07
+	DE	Juli
+	EN	July
+	FR	Juillet
+
+PLUGIN_THISDAY_MONTH_08
+	DE	August
+	EN	August
+	FR	Août
+
+PLUGIN_THISDAY_MONTH_09
+	DE	September
+	EN	September
+	FR	Septembre
+
+PLUGIN_THISDAY_MONTH_10
+	DE	Oktober
+	EN	October
+	FR	Octobre
+
+PLUGIN_THISDAY_MONTH_11
+	DE	November
+	EN	November
+	FR	Novembre
+
+PLUGIN_THISDAY_MONTH_12
+	DE	Dezember
+	EN	December
+	FR	Décembre
+
+PLUGIN_THISDAY_MONTH_01_SHORT
+	DE	Jan.
+	EN	Jan
+	FR	Janv.
+
+PLUGIN_THISDAY_MONTH_02_SHORT
+	DE	Feb.
+	EN	Feb
+	FR	Févr.
+
+PLUGIN_THISDAY_MONTH_03_SHORT
+	DE	März
+	EN	Mar
+	FR	Mars
+
+PLUGIN_THISDAY_MONTH_04_SHORT
+	DE	Apr.
+	EN	Apr
+	FR	Avr.
+
+PLUGIN_THISDAY_MONTH_05_SHORT
+	DE	Mai
+	EN	May
+	FR	Mai
+
+PLUGIN_THISDAY_MONTH_06_SHORT
+	DE	Juni
+	EN	Jun
+	FR	Juin
+
+PLUGIN_THISDAY_MONTH_07_SHORT
+	DE	Juli
+	EN	Jul
+	FR	Juil.
+
+PLUGIN_THISDAY_MONTH_08_SHORT
+	DE	Aug.
+	EN	Aug
+	FR	Août
+
+PLUGIN_THISDAY_MONTH_09_SHORT
+	DE	Sept.
+	EN	Sep
+	FR	Sept.
+
+PLUGIN_THISDAY_MONTH_10_SHORT
+	DE	Okt.
+	EN	Oct
+	FR	Oct.
+
+PLUGIN_THISDAY_MONTH_11_SHORT
+	DE	Nov.
+	EN	Nov
+	FR	Nov.
+
+PLUGIN_THISDAY_MONTH_12_SHORT
+	DE	Dez.
+	EN	Dec
+	FR	Déc.
+
+PLUGIN_THISDAY_ALBUMS_SHORT
+	DE	Alben
+	EN	Albums
+	FR	Albums
+
+PLUGIN_THISDAY_PEOPLE_SHORT
+	DE	Persönlichkeiten
+	EN	People
+	FR	Personnalités
+
+PLUGIN_THISDAY_BORN
+	DE	Geboren
+	EN	Born
+	FR	Naissance
+
+PLUGIN_THISDAY_DIED
+	DE	Gestorben
+	EN	Died
+	FR	Décès
+
+PLUGIN_THISDAY_SEARCH_LIBRARY
+	DE	Bibliothek durchsuchen
+	EN	Search Library
+	FR	Rechercher dans la bibliothèque
+
+PLUGIN_THISDAY_SEARCH_LIBRARY_ARTIST
+	DE	Bibliothek durchsuchen (Künstler)
+	EN	Search Library (Artist)
+	FR	Rechercher dans la bibliothèque (Artiste)
+
+PLUGIN_THISDAY_SEARCH_LIBRARY_BAND
+	DE	Bibliothek durchsuchen (Band)
+	EN	Search Library (Band)
+	FR	Rechercher dans la bibliothèque (Groupe)
+
+PLUGIN_THISDAY_CUSTOM_SEARCH
+	DE	Benutzerdefinierte Suche...
+	EN	Custom Search...
+	FR	Recherche personnalisée...
+
+PLUGIN_THISDAY_LIBRARY_TITLE
+	DE	Bibliothek
+	EN	Library
+	FR	Bibliothèque
+
+PLUGIN_THISDAY_ARTIST_PREFIX
+	DE	Künstler
+	EN	Artist
+	FR	Artiste
+
+PLUGIN_THISDAY_ALBUM_PREFIX
+	DE	Album
+	EN	Album
+	FR	Album
+
+PLUGIN_THISDAY_NO_MATCHES
+	DE	Keine Treffer in der Bibliothek gefunden
+	EN	No matches found in library
+	FR	Aucune correspondance trouvée dans la bibliothèque
+
+PLUGIN_THISDAY_PLAY_VIA
+	DE	Abspielen über
+	EN	Play via
+	FR	Lire via
+
+PLUGIN_THISDAY_RELEASED
+	DE	Veröffentlicht
+	EN	Released
+	FR	Sortie
+
+PLUGIN_THISDAY_LABEL
+	DE	Label
+	EN	Label
+	FR	Label
+
+PLUGIN_THISDAY_PRODUCER
+	DE	Produzent
+	EN	Producer
+	FR	Producteur
+
+PLUGIN_THISDAY_NAME
+	DE	Name
+	EN	Name
+	FR	Nom
+
+PLUGIN_THISDAY_AKA
+	DE	Auch bekannt als
+	EN	Also Known As
+	FR	Également connu sous le nom
+
+PLUGIN_THISDAY_BAND
+	DE	Band
+	EN	Band
+	FR	Groupe
+
+PLUGIN_THISDAY_GENRE
+	DE	Genre
+	EN	Genre
+	FR	Genre
+
+PLUGIN_THISDAY_ROCK_HALL
+	DE	Rock & Roll Hall of Fame
+	EN	Rock & Roll Hall of Fame
+	FR	Rock & Roll Hall of Fame
+
+PLUGIN_THISDAY_FEATURED_ON
+	DE	Gelistet in
+	EN	Featured On
+	FR	Classé dans
+
+PLUGIN_THISDAY_SOURCE
+	DE	Quelle
+	EN	source
+	FR	source
+
+PLUGIN_THISDAY_DEFAULTSOURCE
+	DE	musicthisday.com
+	EN	musicthisday.com
+	FR	musicthisday.com
+
+PLUGIN_THISDAY_UNKNOWN_ARTIST
+	DE	Unbekannter Künstler
+	EN	Unknown Artist
+	FR	Artiste inconnu
+
+PLUGIN_THISDAY_UNKNOWN_ALBUM
+	DE	Unbekanntes Album
+	EN	Unknown Album
+	FR	Album inconnu
+
+PLUGIN_THISDAY_UNKNOWN
+	DE	Unbekannt
+	EN	Unknown
+	FR	Inconnu
+
+PLUGIN_THISDAY_PREV_DAY
+	DE	<<
+	EN	<<
+	FR	<<
+
+PLUGIN_THISDAY_NEXT_DAY
+	DE	>>
+	EN	>>
+	FR	>>
+
+PLUGIN_THISDAY_PREV_ITEM
+	DE	<<
+	EN	<<
+	FR	<<
+
+PLUGIN_THISDAY_NEXT_ITEM
+	DE	>>
+	EN	>>
+	FR	>>
+
+PLUGIN_THISDAY_BACK_TO_TOP
+	DE	Zurück zu This Day
+	EN	Back to This Day
+	FR	Retour à This Day
+
+PLUGIN_THISDAY_SWITCH_TO_PEOPLE
+	DE	Zu Persönlichkeiten wechseln
+	EN	Switch to People
+	FR	Passer aux personnalités
+
+PLUGIN_THISDAY_SWITCH_TO_ALBUMS
+	DE	Zu Alben wechseln
+	EN	Switch to Albums
+	FR	Passer aux albums
+
+PLUGIN_THISDAY_RATE_LIMITED
+	DE	Zu viele Anfragen. Bitte warten Sie einige Sekunden, bevor Sie weitere Daten laden.
+	EN	Too many requests. Please wait a few seconds before loading more dates.
+	FR	Trop de requêtes. Veuillez patienter quelques secondes avant de charger d'autres dates.
+
+PLUGIN_THISDAY_SLOW_DOWN
+	DE	Bitte warten Sie einen Moment, bevor Sie ein weiteres nicht zwischengespeichertes Datum laden.
+	EN	Please wait a moment before loading another uncached date.
+	FR	Veuillez patienter un instant avant de charger une autre date non mise en cache.
+
+PLUGIN_THISDAY_FILTER_ON
+	DE	Bibliotheksfilter: Ein (Klicken für alle)
+	EN	Library Filter: On (Click to Show All)
+	FR	Filtre bibliothèque : Activé (Cliquer pour tout afficher)
+
+PLUGIN_THISDAY_FILTER_OFF
+	DE	Bibliotheksfilter: Aus (Klicken für nur Bibliothek)
+	EN	Library Filter: Off (Click for Library Only)
+	FR	Filtre bibliothèque : Désactivé (Cliquer pour la bibliothèque uniquement)
+
+PLUGIN_THISDAY_CAUSE_OF_DEATH
+	DE	Todesursache
+	EN	Cause of death
+	FR	Cause du décès
+
+PLUGIN_THISDAY_AGE
+	DE	Alter
+	EN	age
+	FR	âge
+
+PLUGIN_THISDAY_HIDE_CAUSE
+	DE	Todesursache ausblenden
+	EN	Hide Cause of Death
+	FR	Masquer la cause du décès
+
+PLUGIN_THISDAY_HIDE_CAUSE_DESC
+	DE	Wenn aktiviert, wird die Zeile mit der Todesursache in der Detailansicht einer Persönlichkeit ausgeblendet.
+	EN	When enabled, the cause of death line is hidden from person detail views.
+	FR	Lorsque cette option est activée, la ligne indiquant la cause du décès est masquée dans les détails d'une personnalité.
+
+PLUGIN_THISDAY_RECENT_DEATHS_TITLE
+	DE	Kürzliche Todesfälle
+	EN	Recent Deaths
+	FR	Décès récents
+
+PLUGIN_THISDAY_RECENT_DEATHS_SUB
+	DE	Musiker, die kürzlich verstorben sind
+	EN	Musicians who recently passed away
+	FR	Musiciens récemment décédés
+
+PLUGIN_THISDAY_NO_RECENT_DEATHS
+	DE	Keine kürzlichen Todesfälle im ausgewählten Zeitraum gefunden.
+	EN	No recent deaths found in the selected period.
+	FR	Aucun décès récent trouvé pour la période sélectionnée.
+
+PLUGIN_THISDAY_RECENT_DAYS
+	DE	Zeitraum für kürzliche Todesfälle (Tage)
+	EN	Recent Deaths Window (Days)
+	FR	Période des décès récents (jours)
+
+PLUGIN_THISDAY_RECENT_DAYS_DESC
+	DE	Anzahl der Tage, für die kürzliche Todesfälle in der Ansicht „Kürzliche Todesfälle“ angezeigt werden (Standard: 7).
+	EN	Number of days of recent deaths to display in the Recent Deaths view (default: 7).
+	FR	Nombre de jours de décès récents à afficher dans la vue Décès récents (par défaut : 7).
+
+PLUGIN_THISDAY_HIDE_EMPTY_EXTRAS
+	DE	Leere Startbildschirm-Bereiche ausblenden
+	EN	Hide Empty Home Extras
+	FR	Masquer les sections d'accueil vides
+
+PLUGIN_THISDAY_HIDE_EMPTY_EXTRAS_DESC
+	DE	Wenn aktiviert, werden Material-Skin-Startbildschirmzeilen ohne passende Einträge ausgeblendet, anstatt eine Meldung „Keine Einträge“ anzuzeigen.
+	EN	When enabled, Material Skin Home Extra rows with no matching entries are hidden instead of showing a "No entries" message.
+	FR	Lorsque cette option est activée, les lignes d'accueil Material Skin sans entrée correspondante sont masquées au lieu d'afficher un message « Aucune entrée ».
