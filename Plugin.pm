@@ -95,7 +95,7 @@ my @IGNORED_CAUSES_OF_DEATH = (
     qr/^unknown(?:\s+causes?)?$/i,
 );
 
-my $cache = Slim::Utils::Cache->new('thisday', 8);	# second parameter is a version id - increment if cache data content changes in breaking way
+my $cache = Slim::Utils::Cache->new('thisday', 9);	# second parameter is a version id - increment if cache data content changes in breaking way
 my $CACHE_TTL               = 82800; # 23 hours (albums & people)
 my $RECENT_DEATHS_CACHE_TTL = 21600; # 6 hours  (recent_deaths)
 
@@ -1307,12 +1307,14 @@ sub _normalizeMusicThisDay {
         $norm->{_lists}->{$listName} ||= $listUrl;
     };
 
-    $addList->($row->{list_name}, $row->{list_page}) if $row->{list_name};
+    $addList->($row->{list_name},          $row->{list_page})          if $row->{list_name};
+    $addList->($row->{list_unranked_name}, $row->{list_unranked_page}) if $row->{list_unranked_name};
 
     if ($row->{lists} && ref $row->{lists} eq 'ARRAY') {
         for my $listEntry (@{ $row->{lists} }) {
             if (ref($listEntry) eq 'HASH') {
                 $addList->($listEntry->{list_name} || $listEntry->{name}, $listEntry->{list_page});
+                $addList->($listEntry->{list_unranked_name}, $listEntry->{list_unranked_page});
             } else {
                 $addList->($listEntry, '');
             }
@@ -1956,12 +1958,27 @@ sub _handleLibraryAlbumTracks {
 
         # Only highlight if some—but not all—tracks match
         my $highlightPartial = ($matchCount > 0 && $matchCount < scalar(@tracks)) ? 1 : 0;
+        my $req       = $pt && $pt->{request};
+        my $isBrowser = ($pt && $pt->{isWeb}) ? 1 : _isWebBrowser($client, $args, $req);
+
+        $log->debug(sprintf(
+            "_handleLibraryAlbumTracks: isBrowser=%d, isCli=%d, isWeb=%s, hasReq=%d, tags='%s', features='%s', clientClass='%s'",
+            $isBrowser,
+            $isCli,
+            ($pt && defined $pt->{isWeb}) ? $pt->{isWeb} : 'undef',
+            $req ? 1 : 0,
+            ($req && $req->getParam('tags'))     || ($args && $args->{tags})     || '',
+            ($req && $req->getParam('features')) || ($args && $args->{features}) || '',
+            $client ? ref($client) : 'none'
+        ));
+
+        my $matchMarker = $isBrowser ? "\x{2605} " : '* ';
 
         for my $i (0 .. $#tracks) {
             my $track       = $tracks[$i];
             my $trackArtist = $track->artist ? $track->artist->name : '';
             my $showArtist  = $trackArtist && ($isComp || lc($trackArtist) ne lc($albumArtist));
-            my $prefix      = ($highlightPartial && $trackMatches[$i]) ? "\x{2605} " : '';
+            my $prefix      = ($highlightPartial && $trackMatches[$i]) ? $matchMarker : '';
 
             my $displayTitle = $prefix . ($showArtist
                 ? $track->title . " - $trackArtist"
@@ -2074,6 +2091,7 @@ sub _buildLibraryAlbumItem {
         my $pt = {
             albumId => $albumObj->id,
             title   => $albumObj->title,
+	    isWeb   => 1,
         };
         $pt->{matchArtist} = $matchArtist if defined $matchArtist && length $matchArtist;
 
@@ -2849,6 +2867,7 @@ sub cliSearchRequest {
                 name          => $title,
                 matchArtist   => $matchArtist,
                 isCli         => 1,
+                request       => $request,
             });
         }
 
@@ -2858,6 +2877,7 @@ sub cliSearchRequest {
                 title       => $title,
                 matchArtist => $matchArtist,
                 isCli       => 1,
+                request     => $request,
             });
         }
 
