@@ -25,7 +25,7 @@
 
 1. Available via Manage Plugins interface in Lyrion Music Server as a 3rd party plugin
 2. Enable **This Day** and restart Lyrion Music Server.
-3. *(Optional)* In **Material Skin**, open the Home screen menu (**Configure Home Screen**) to enable the **Albums Released On This Day**, **People on This Day** and **Recent Deaths** Home Extra rows.
+3. *(Optional)* In **Material Skin**, open the Home screen items menu from the icon on the Home bar to enable the **Albums Released On This Day**, **People on This Day** and **Recent Deaths** Home Extra rows.
 
 ## Credits
 
